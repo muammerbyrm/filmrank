@@ -1,0 +1,28 @@
+# Gradle & Build
+.gradle/
+**/build/
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# IDE
+*.iml
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local config, secrets & signing
+local.properties
+keystore.properties
+*.jks
+*.keystore
+.env
+.env.*
+google-services.json
+
+# Legacy scratch prototype
+/untitled1/

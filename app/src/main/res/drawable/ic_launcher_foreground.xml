@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Reelix Siyah-Beyaz Minimalist Logo: Dikey Reels Film Şeridi + Geometrik R + Play Üçgeni -->
+
+    <!-- Sol film şeridi delikleri (4 adet dikey Reels karesi) -->
+    <path android:fillColor="#FFFFFF" android:pathData="M24,29 h5.5 v5.5 h-5.5 z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M24,42.5 h5.5 v5.5 h-5.5 z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M24,56 h5.5 v5.5 h-5.5 z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M24,69.5 h5.5 v5.5 h-5.5 z" />
+
+    <!-- Sağ film şeridi delikleri (4 adet dikey Reels karesi) -->
+    <path android:fillColor="#FFFFFF" android:pathData="M78.5,29 h5.5 v5.5 h-5.5 z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M78.5,42.5 h5.5 v5.5 h-5.5 z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M78.5,56 h5.5 v5.5 h-5.5 z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M78.5,69.5 h5.5 v5.5 h-5.5 z" />
+
+    <!-- Merkez keskin beyaz 'R' gövdesi (sol dikey sütun + üst kavis + sağ çapraz bacak) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,29 L57,29 C67.5,29 73,34.5 73,43 C73,49.8 69.2,54.6 62.6,56.3 L73.5,75 L63.5,75 L53.5,57.5 L45,57.5 L45,75 L36,75 Z M45,37.2 L45,49.4 L55.8,49.4 C61.2,49.4 64,46.9 64,43.3 C64,39.7 61.2,37.2 55.8,37.2 Z" />
+
+    <!-- 'R' içindeki negatif alan yerine net beyaz Play (▶) üçgeni aksanı -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48.5,39.8 L59.5,43.3 L48.5,46.8 Z" />
+</vector>

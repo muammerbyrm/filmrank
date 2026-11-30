@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Reelix Saf Siyah Obsidyen Zemin -->
+    <path
+        android:fillColor="#090A0D"
+        android:pathData="M0,0h108v108h-108z" />
+    <!-- Çok ince monokrom sinema çerçeve halkası -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M14,14 L94,14 L94,94 L14,94 Z"
+        android:strokeWidth="1.2"
+        android:strokeColor="#1FFFFFFF" />
+</vector>

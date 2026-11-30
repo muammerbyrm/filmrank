@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Reelix</string>
+    <string name="nav_feed">Keşfet</string>
+    <string name="nav_releases">Yeniler</string>
+    <string name="nav_library">Kütüphane</string>
+    <string name="nav_stats">Profil</string>
+    <string name="search_hint">Doğal dil ile ara (örn. karanlık psikolojik)</string>
+    <string name="btn_like">Beğen</string>
+    <string name="btn_dislike">Beğenme</string>
+    <string name="btn_plan">İzlenecek</string>
+    <string name="btn_watching">İzliyorum</string>
+    <string name="btn_watched">İzledim</string>
+    <string name="btn_why">Neden?</string>
+    <string name="btn_more">daha fazla ▲</string>
+</resources>
